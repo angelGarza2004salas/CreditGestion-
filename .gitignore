@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.user
+
+# Build
+**/bin/
+**/obj/
+
+# Entorno
+.env
+
+# Logs
+logs/
+*.log
+
+# Uploads
+**/wwwroot/uploads/

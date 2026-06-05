@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CreditGestion.API/CreditGestion.API.csproj" />
+    <Project Path="src/CreditGestion.Application/CreditGestion.Application.csproj" />
+    <Project Path="src/CreditGestion.Domain/CreditGestion.Domain.csproj" />
+    <Project Path="src/CreditGestion.Infrastructure/CreditGestion.Infrastructure.csproj" />
+    <Project Path="src/CreditGestion.Web/CreditGestion.Web.csproj" />
+  </Folder>
+</Solution>
